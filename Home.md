@@ -11,7 +11,12 @@ app
 │   │   entity.model.ts
 └─── routes
 │   │   entity.route.ts
-
+└─── entities
+|    └─── entity
+│        │   entity-list.component.ts
+│        │   entity-list.component.html
+│        │   entity-list.component.ts
+│        │   entity-list.component.ts
 ```
 
 # use date directive with instant fields 
