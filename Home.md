@@ -13,10 +13,14 @@ app
 │   │   entity.route.ts
 └─── entities
 |    └─── entity
+│        │   entity-add.component.ts
+│        │   entity-add.component.html
+│        │   entity-delete.component.ts
+│        │   entity-delete.component.html
+│        │   entity-dialog.component.ts
+│        │   entity-dialog.component.html
 │        │   entity-list.component.ts
 │        │   entity-list.component.html
-│        │   entity-list.component.ts
-│        │   entity-list.component.ts
 ```
 
 # use date directive with instant fields 
