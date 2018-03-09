@@ -17,6 +17,8 @@ app
 │        │   entity-add.component.html
 │        │   entity-delete.component.ts
 │        │   entity-delete.component.html
+│        │   entity-details.component.ts
+│        │   entity-details.component.html
 │        │   entity-dialog.component.ts
 │        │   entity-dialog.component.html
 │        │   entity-list.component.ts
